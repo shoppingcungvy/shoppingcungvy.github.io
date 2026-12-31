@@ -23,8 +23,13 @@ img{display:block;max-width:100%;height:auto}
 .kenh svg{width:22px;height:22px;flex:none;fill:currentColor}
 
 .mon{padding:56px var(--le)}
-.mon h2{font-size:30px;margin-bottom:24px}
-.mon ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.mon h2{font-size:30px;margin-bottom:18px}
+.mon input{position:absolute;opacity:0}
+.mon label{display:inline-block;margin:0 8px 24px 0;padding:11px 20px;border-radius:14px;background:var(--nhat);color:var(--dam);font:700 16px/22px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+.mon input:checked+label{background:var(--dam);color:#fff}
+.mon input:focus-visible+label{outline:3px solid #ffc93c;outline-offset:3px}
+#tab-gd:checked~.qa,#tab-qa:checked~.gd{display:none}
+.mon ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .mon a{display:block;text-decoration:none}
 .mon span{position:relative;display:block}
 .mon img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
@@ -46,5 +51,5 @@ img{display:block;max-width:100%;height:auto}
  .dau h1{font-size:clamp(32px,9.6vw,44px)}
  .kenh{max-width:none;margin-top:22px}.kenh a{padding:0 14px}
  .mon{padding-top:36px;padding-bottom:40px}.mon ul{grid-template-columns:1fr 1fr;gap:22px 14px}
- .mon h2{font-size:26px;margin-bottom:18px}.mon h3{font-size:15px}
+ .mon h2{font-size:26px;margin-bottom:14px}.mon label{margin-bottom:18px}.mon h3{font-size:15px}
 }

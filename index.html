@@ -4,7 +4,7 @@
 <meta name="description" content="Khoan mua, để Vy soi đã! Đồ hay cho nhà bạn.">
 <meta property="og:title" content="Shopping cùng Vy"><meta property="og:description" content="Khoan mua, để Vy soi đã!">
 <meta property="og:image" content="https://shoppingcungvy.github.io/anh/vy.jpg">
-<link rel="icon" href="vy.jpg"><link rel="stylesheet" href="style.css"></head><body>
+<link rel="icon" href="vy.jpg"><link rel="stylesheet" href="style.css?v=2"></head><body>
 <header class="dau caro">
 <div><p>Shopping cùng Vy</p>
 <h1>Khoan mua,<br>để Vy soi đã!</h1>
@@ -17,12 +17,16 @@
 <img src="anh/vy.jpg" alt="Vy, người dẫn kênh do AI tạo" width="1000" height="1242">
 </header>
 <main class="mon" id="mon"><h2>Món trong video</h2>
-<!-- Món mới thêm lên đầu: ảnh vuông 640 trong anh/, link Reel Facebook -->
-<ul>
+<input type="radio" name="tab" id="tab-gd" checked><label for="tab-gd">Đồ gia dụng</label>
+<input type="radio" name="tab" id="tab-qa"><label for="tab-qa">Quần áo</label>
+<!-- Món mới thêm lên đầu đúng tab: ảnh vuông 640 trong anh/, link Reel Facebook -->
+<ul class="gd" aria-label="Đồ gia dụng">
 <li><a href="https://www.facebook.com/reel/1487218603584027/"><span><img src="anh/ke-gia-vi.jpg" alt="" width="640" height="640"></span><h3>Kệ gia vị</h3></a></li>
-<li><a href="https://www.facebook.com/reel/1687611629473028/"><span><img src="anh/ao-len-hong.jpg" alt="" width="640" height="640"></span><h3>Áo len hồng</h3></a></li>
 <li><a href="https://www.facebook.com/reel/2638208456679620/"><span><img src="anh/noi-lau-dien.jpg" alt="" width="640" height="640"></span><h3>Nồi lẩu điện</h3></a></li>
 <li><a href="https://www.facebook.com/reel/29322963910708121/"><span><img src="anh/gia-up-chen.jpg" alt="" width="640" height="640"></span><h3>Giá úp chén</h3></a></li>
+</ul>
+<ul class="qa" aria-label="Quần áo">
+<li><a href="https://www.facebook.com/reel/1687611629473028/"><span><img src="anh/ao-len-hong.jpg" alt="" width="640" height="640"></span><h3>Áo len hồng</h3></a></li>
 </ul></main>
 <footer class="cuoi">
 <p>Vy và hình món do AI tạo. Quảng cáo: link Shopee ở bình luận video là link tiếp thị liên kết, kênh nhận hoa hồng khi bạn mua.</p>
