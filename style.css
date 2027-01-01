@@ -40,6 +40,7 @@ img{display:block;max-width:100%;height:auto}
 .mon h3{margin:12px 0 0;font-size:17px;font-weight:700}
 .mon p{margin:5px 0 0;font-size:15px;line-height:1.4;color:#4a5b78}
 .mon p b{margin-right:6px;padding:1px 7px;border-radius:7px;background:#ffe9ad;color:#5c4200;white-space:nowrap}
+.mon p i{margin-right:6px;padding:1px 7px;border-radius:7px;background:#d0011b;color:#fff;font-style:normal;font-weight:700;white-space:nowrap}
 .mon a:hover h3{text-decoration:underline}
 .cuoi{padding:24px var(--le) 36px;font-size:14px;color:#4a5872;background:var(--nhat)}
 .cuoi p{margin:0 0 6px}
