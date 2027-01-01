@@ -50,10 +50,14 @@ img{display:block;max-width:100%;height:auto}
 .ghi,.van footer{font-size:.92rem;color:#4a5872}.van footer{margin-top:3em}
 
 @media(max-width:760px){
- .dau{grid-template-columns:1fr;gap:24px;padding-top:20px;padding-bottom:32px}
- .dau>img{order:-1;aspect-ratio:1/.92}
- .dau h1{font-size:clamp(32px,9.6vw,44px)}
- .kenh{max-width:none;margin-top:22px}.kenh a{padding:0 14px}
- .mon{padding-top:36px;padding-bottom:40px}.mon ul{grid-template-columns:1fr 1fr;gap:22px 14px}
+ /* đầu trang gọn để thấy món ngay màn đầu */
+ .dau{grid-template-columns:104px 1fr;gap:0 16px;padding-top:16px;padding-bottom:16px}
+ .dau>div{display:contents}
+ .dau>img{order:-1;grid-row:1/3;aspect-ratio:1;border-radius:20px}
+ .dau p{align-self:end;margin:0 0 4px;font-size:15px}
+ .dau h1{align-self:start;font-size:clamp(23px,7vw,30px)}
+ .kenh{grid-column:1/-1;grid-template-columns:repeat(4,1fr);gap:8px;max-width:none;margin-top:14px}
+ .kenh a{flex-direction:column;justify-content:center;gap:4px;min-height:56px;padding:6px 2px;font-size:12px}
+ .mon{padding-top:22px;padding-bottom:40px}.mon ul{grid-template-columns:1fr 1fr;gap:22px 14px}
  .mon h2{font-size:26px;margin-bottom:14px}.mon label{margin:0 4px 10px 0;padding:11px 16px;font-size:15px}.mon ul{margin-top:8px}.mon h3{font-size:15px}.mon p{font-size:14px}
 }
