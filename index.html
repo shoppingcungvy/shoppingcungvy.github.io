@@ -51,5 +51,7 @@
 // #gd, #qa, #bm ở cuối địa chỉ mở đúng tab
 function moTab(){var t=document.getElementById('tab-'+location.hash.slice(1));if(t){t.checked=true;document.getElementById('mon').scrollIntoView()}}
 addEventListener('hashchange',moTab);moTab();
+// bấm tab thì đổi địa chỉ, để chia sẻ link mở đúng tab
+document.querySelectorAll('input[name=tab]').forEach(function(t){t.addEventListener('change',function(){history.replaceState(null,'','#'+t.id.slice(4))})});
 </script>
 </body></html>
