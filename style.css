@@ -38,6 +38,8 @@ img{display:block;max-width:100%;height:auto}
  background:#ffc93c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2318386e' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/26px no-repeat}
 .mon .mua span::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2318386e' d='M17 8V7A5 5 0 0 0 7 7v1H4l1 13h14l1-13zM9 7a3 3 0 0 1 6 0v1H9z'/%3E%3C/svg%3E")}
 .mon h3{margin:12px 0 0;font-size:17px;font-weight:700}
+.mon p{margin:5px 0 0;font-size:15px;line-height:1.4;color:#4a5b78}
+.mon p b{margin-right:6px;padding:1px 7px;border-radius:7px;background:#ffe9ad;color:#5c4200;white-space:nowrap}
 .mon a:hover h3{text-decoration:underline}
 .cuoi{padding:24px var(--le) 36px;font-size:14px;color:#4a5872;background:var(--nhat)}
 .cuoi p{margin:0 0 6px}
@@ -53,5 +55,5 @@ img{display:block;max-width:100%;height:auto}
  .dau h1{font-size:clamp(32px,9.6vw,44px)}
  .kenh{max-width:none;margin-top:22px}.kenh a{padding:0 14px}
  .mon{padding-top:36px;padding-bottom:40px}.mon ul{grid-template-columns:1fr 1fr;gap:22px 14px}
- .mon h2{font-size:26px;margin-bottom:14px}.mon label{margin:0 4px 10px 0;padding:11px 16px;font-size:15px}.mon ul{margin-top:8px}.mon h3{font-size:15px}
+ .mon h2{font-size:26px;margin-bottom:14px}.mon label{margin:0 4px 10px 0;padding:11px 16px;font-size:15px}.mon ul{margin-top:8px}.mon h3{font-size:15px}.mon p{font-size:14px}
 }
